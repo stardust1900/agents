@@ -1,0 +1,77 @@
+import type { AgentCardData } from '../types'
+import {
+  AfterSalesIcon,
+  ChatIcon,
+  ContentIcon,
+  KnowledgeIcon,
+  MarketingIcon,
+  ResearchIcon,
+  TrendsIcon,
+} from '../components/icons'
+
+// 跳转地址默认为本地占位端口；部署后在这里改为线上地址即可。
+export const agents: AgentCardData[] = [
+  {
+    id: 'knowledge-qa',
+    name: 'Knowledge-QA',
+    category: 'RAG 问答',
+    description: '基于本地 PDF 知识库的检索增强问答，回答附带页码引用，并实时展示检索过程与流式输出。',
+    url: 'http://localhost:3001',
+    icon: KnowledgeIcon,
+    accent: 'from-amber-500 to-orange-400',
+  },
+  {
+    id: 'ai-chat-assistant',
+    name: 'AI Chat Assistant',
+    category: '可嵌入助手',
+    description: '一行脚本即可嵌入任意网站的 AI 聊天助手，自动理解页面内容并通过函数调用查询业务 API。',
+    url: 'http://localhost:3002',
+    icon: ChatIcon,
+    accent: 'from-rose-400 to-orange-300',
+  },
+  {
+    id: 'ai-trends-agent',
+    name: 'AI Trends',
+    category: '资讯聚合',
+    description: '每日定时聚合 Hacker News、Dev.to 等多源 AI 资讯，经筛选、打分与去重后生成趋势报告。',
+    url: 'http://localhost:3003',
+    icon: TrendsIcon,
+    accent: 'from-orange-500 to-amber-400',
+  },
+  {
+    id: 'deep-research-agent',
+    name: 'Deep Research',
+    category: '深度研究',
+    description: '拆解研究问题并由用户确认，联网与学术双源检索，产出带引用的报告，支持版本回溯与追问。',
+    url: 'http://localhost:3004',
+    icon: ResearchIcon,
+    accent: 'from-orange-600 to-rose-400',
+  },
+  {
+    id: 'content-creator-agent',
+    name: 'Content Creator',
+    category: '内容创作',
+    description: '从选题调研、结构化大纲到流式成稿，提供 SEO 优化、风格记忆与文章版本管理能力。',
+    url: 'http://localhost:3005',
+    icon: ContentIcon,
+    accent: 'from-rose-500 to-pink-400',
+  },
+  {
+    id: 'marketing-campaign-agent',
+    name: 'Marketing Campaign',
+    category: '营销策划',
+    description: '分阶段引导完成营销活动规划，品牌与渠道方案并行生成，每个环节都可人工反馈与迭代。',
+    url: 'http://localhost:3006',
+    icon: MarketingIcon,
+    accent: 'from-amber-500 to-red-400',
+  },
+  {
+    id: 'after-sales-assistant',
+    name: 'After-Sales Assistant',
+    category: '智能客服',
+    description: '识别咨询意图并路由到订单查询、退款与换货流程，按需检索知识库，支持中英双语对话。',
+    url: 'http://localhost:3007',
+    icon: AfterSalesIcon,
+    accent: 'from-orange-400 to-red-300',
+  },
+]

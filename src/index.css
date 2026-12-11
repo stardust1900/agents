@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-cream-50 font-sans text-stone-800 antialiased;
+    background-image:
+      radial-gradient(ellipse 70% 50% at 12% -12%, rgba(251, 191, 36, 0.22), transparent 62%),
+      radial-gradient(ellipse 60% 48% at 88% 2%, rgba(251, 113, 133, 0.16), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 50% 100%, rgba(249, 115, 22, 0.08), transparent 70%),
+      linear-gradient(180deg, #fffbf5 0%, #fff7ee 58%, #fff2e8 100%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    @apply bg-orange-200 text-stone-900;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-orange-100 bg-white/70 shadow-[0_18px_60px_-24px_rgba(180,83,9,0.18)] backdrop-blur-xl;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-orange-600 via-rose-500 to-amber-500 bg-clip-text text-transparent;
+  }
+
+  .agent-card {
+    @apply glass-panel relative flex h-full flex-col overflow-hidden rounded-3xl p-6 transition-all duration-300 ease-out;
+    @apply hover:-translate-y-1.5 hover:border-orange-200 hover:bg-white/90 hover:shadow-[0_28px_80px_-24px_rgba(234,88,12,0.3)];
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 focus-visible:ring-offset-cream-50;
+  }
+
+  .agent-card::before {
+    content: '';
+    @apply pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-orange-200 to-transparent opacity-80;
+  }
+
+  .agent-card::after {
+    content: '';
+    @apply pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-orange-300/20 opacity-0 blur-3xl transition-opacity duration-300;
+  }
+
+  .agent-card:hover::after {
+    @apply opacity-100;
+  }
+}
