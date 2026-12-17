@@ -7,7 +7,7 @@ interface AgentGridProps {
 
 export default function AgentGrid({ agents }: AgentGridProps) {
   return (
-    <section id="agents" aria-label="Agent 列表" className="scroll-mt-24 pb-20">
+    <section id="agents" aria-label="Agent 列表" className="scroll-mt-24 pb-10">
       <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-orange-600/80">Explore Agents</p>

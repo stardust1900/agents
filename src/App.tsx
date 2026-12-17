@@ -1,5 +1,6 @@
 import { ArrowDown } from 'lucide-react'
 import AgentGrid from './components/AgentGrid'
+import AutoRelaxedAd from './components/AutoRelaxedAd'
 import Header from './components/Header'
 import { agents } from './data/agents'
 
@@ -44,6 +45,10 @@ export default function App() {
 
         <AgentGrid agents={agents} />
       </main>
+
+      <section aria-label="推荐广告" className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        <AutoRelaxedAd />
+      </section>
 
       <footer className="relative border-t border-orange-100 py-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 text-xs text-stone-500 sm:flex-row sm:px-8 lg:px-10">
